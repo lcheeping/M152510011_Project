@@ -1,0 +1,66 @@
+{
+  "cross_validation": {
+    "model": {
+      "mae": {
+        "mean": 118.6,
+        "std": 12.3
+      },
+      "rmse": {
+        "mean": 161.8,
+        "std": 14.9
+      },
+      "r2": {
+        "mean": 0.21,
+        "std": 0.13
+      }
+    },
+    "baseline": {
+      "mae": {
+        "mean": 143.6,
+        "std": 11.6
+      },
+      "rmse": {
+        "mean": 188.0,
+        "std": 23.4
+      },
+      "r2": {
+        "mean": -0.04,
+        "std": 0.02
+      }
+    }
+  },
+  "test": {
+    "model": {
+      "mae": 92.4,
+      "rmse": 155.1,
+      "r2": 0.349,
+      "bias": -87.7
+    },
+    "baseline": {
+      "mae": 176.5,
+      "rmse": 205.5,
+      "r2": -0.144
+    }
+  },
+  "alert_lines": {
+    "100": {
+      "tp": 30,
+      "fn": 2,
+      "fp": 19,
+      "tn": 19
+    },
+    "150": {
+      "tp": 11,
+      "fn": 21,
+      "fp": 0,
+      "tn": 38
+    }
+  },
+  "importance_days": {
+    "Activation Year": 52.3,
+    "Activation Month": 9.2,
+    "Owner Department": 3.8,
+    "Strategic Theme": 1.1,
+    "Owner Epic Count": -0.2
+  }
+}

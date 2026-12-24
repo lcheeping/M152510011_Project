@@ -1,0 +1,44 @@
+/* Orange = High Risk, green = Low Risk, berry = 150-day target. Same meaning as the report and the Tableau dashboard. */
+.stMainBlockContainer { max-width: 1180px; padding-top: 4.75rem; } /* the page header covers the first 3.75rem */
+
+.banner { background: linear-gradient(90deg, #064E47 0%, #0A8276 100%); border-radius: 12px; padding: 30px 34px 28px; }
+.banner h1 { color: #fff; font-size: 30px; font-weight: 700; line-height: 1.2; margin: 0 0 10px; padding: 0; }
+.banner p { color: #EAF5F3; font-size: 16px; margin: 0; }
+
+.cards-box { container-type: inline-size; width: 100%; }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
+.cards.n4 { grid-template-columns: repeat(4, 1fr); }
+@container (max-width: 760px) { .cards.n4 { grid-template-columns: repeat(2, 1fr); } }
+@container (max-width: 480px) { .cards, .cards.n4 { grid-template-columns: 1fr; } }
+.card { background: #F3F5F7; border-left: 5px solid #0A8276; border-radius: 8px; padding: 16px 18px; }
+.card.high { border-left-color: #C2500A; }
+.card .label { color: #46525C; font-size: 14px; }
+.card .value { color: #1D252D; font-size: 27px; font-weight: 700; line-height: 1.25; margin: 6px 0 4px; }
+.card .value.text { font-size: 21px; padding: 4px 0; }
+.card .note { color: #46525C; font-size: 14px; line-height: 1.35; }
+
+.pill { border-radius: 999px; color: #fff; display: inline-block; font-size: 15px; font-weight: 700; padding: 5px 16px; white-space: nowrap; }
+.pill.big { font-size: 20px; padding: 6px 20px; }
+.pill.high { background: #C2500A; }
+.pill.low { background: #0A8276; }
+.legend { display: grid; gap: 14px; font-size: 14px; line-height: 1.4; }
+.legend .pill { margin-bottom: 5px; }
+
+.scale { padding-right: 6px; }
+.scale .row { margin-bottom: 14px; }
+.scale .name { color: #1D252D; font-size: 14px; }
+.scale .track { display: flex; height: 34px; margin-top: 32px; position: relative; }
+.scale .zone { align-items: center; display: flex; font-size: 14px; font-weight: 700; justify-content: center; overflow: hidden; white-space: nowrap; }
+.scale .zone.low { background: #0A8276; border-radius: 6px 0 0 6px; color: #fff; }
+.scale .zone.high { background: #F97414; border-radius: 0 6px 6px 0; color: #1D252D; }
+.scale .mark { color: #1D252D; font-size: 16px; font-weight: 700; position: absolute; text-align: center; top: -29px; transform: translateX(-50%); white-space: nowrap; }
+.scale .mark::after { border-left: 7px solid transparent; border-right: 7px solid transparent; border-top: 9px solid #1D252D; content: ""; display: block; margin: 0 auto; width: 0; }
+.scale .ticks { color: #46525C; font-size: 13px; height: 20px; position: relative; }
+.scale .ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.scale .ticks span:first-child { transform: none; }
+.scale .ticks span:last-child { transform: translateX(-100%); }
+
+.advice { border-radius: 10px; font-size: 16px; line-height: 1.5; padding: 16px 20px; }
+.advice.high { background: #FDEEE2; }
+.advice.low { background: #E6F3F1; }
+.advice a { color: #8A3906; display: inline-block; font-weight: 700; margin-top: 10px; }
